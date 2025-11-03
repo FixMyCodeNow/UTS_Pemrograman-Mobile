@@ -91,3 +91,6 @@ class LayananPage extends StatelessWidget {
     );
   }
 }
+
+// Satriyo Akbar Maulana
+// 41823010133
